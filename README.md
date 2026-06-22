@@ -6,15 +6,15 @@ A web-based Smart Parking Management System built using **Python (Flask)** and *
 ### Signup Page
 ![Signup Page](images/signup.png)
 ### Login Page
-![Login Page](images/login.png)
+![Login Page](images/loginpage.png)
 ### Dashboard
-![Dashboard](images/dashboard.png)
+![DashBoard](<images/dashboard .png>)
 ### Park Vehicle
-![Park Vehicle](images/park_vehicle.png)
+![park Vehicle](<images/park_vehicle .png>)
 ### Parked Vehicle
-![Park Vehicle](images/parked_vehicles.png)
+![parked Vehicle](<images/parked_vehicles .png>)
 ### Parking Layout
-![Park Vehicle](images/parking_layout.png)
+![parking layout](<images/parking_layout .png>)
 
 ### History Page
 ![History](screenshots/history.png)
